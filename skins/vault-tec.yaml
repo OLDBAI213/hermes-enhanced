@@ -1,0 +1,37 @@
+name: vault-tec
+mode: dark
+
+defs:
+  green: '#00ff73'
+  greenDark: '#00cc5c'
+  greenLight: '#33ff99'
+  amber: '#FFB000'
+  amberDark: '#CC8C00'
+  cyan: '#00ffff'
+  red: '#ff4444'
+  bg: '#0a0a0a'
+  bgAlt: '#111111'
+  bgLight: '#1a1a1a'
+  fg: '#e0e0e0'
+  fgDim: '#888888'
+  fgBright: '#ffffff'
+  border: '#333333'
+  borderBright: '#555555'
+
+tokens:
+  primary: '{defs.green}'
+  secondary: '{defs.amber}'
+  accent: '{defs.cyan}'
+  success: '{defs.green}'
+  warning: '{defs.amber}'
+  error: '{defs.red}'
+  info: '{defs.cyan}'
+  text: '{defs.fg}'
+  textDim: '{defs.fgDim}'
+  textBright: '{defs.fgBright}'
+  bg: '{defs.bg}'
+  bgAlt: '{defs.bgAlt}'
+  bgPanel: '{defs.bgLight}'
+  border: '{defs.border}'
+  borderBright: '{defs.borderBright}'
+  label: '{defs.amber}'
